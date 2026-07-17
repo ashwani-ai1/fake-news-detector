@@ -1,0 +1,7 @@
+streamlit
+pandas
+scikit-learn
+matplotlib
+wordcloud
+newspaper3k
+lxml_html_clean
